@@ -38,6 +38,7 @@ job_environments:
     APP_HOSTPATH: test-pluto
     CONTAINER_PREFIX: planet4-test-pluto
     WP_DB_NAME_PREFIX: planet4-testplut_wordpress
+    PARENT_VERSION: resolute
   develop_environment: &develop_environment
     APP_ENVIRONMENT: development
     APP_HOSTNAME: www-dev.greenpeace.org
